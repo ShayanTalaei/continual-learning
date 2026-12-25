@@ -25,7 +25,7 @@ declare -A model_map=(
 
 # Start the fine-tuning job in a detached tmux session
 tmux new-session -d -s "training_job_${task}" '
-export HF_TOKEN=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
+# Use the Hugging Face login on this machine or set HF_TOKEN in the environment.
 
   export CUDA_VISIBLE_DEVICES=0,1,2,3
     export NCCL_IGNORE_DISABLED_P2P=1
