@@ -1,4 +1,4 @@
-export HF_TOKEN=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
+# Use the Hugging Face login on this machine or set HF_TOKEN in the environment.
 pip install tqdm tensorboard dotenv fireworks-ai google-genai anthropic together dotenv tqdm datasets bert-score scikit-learn mixlora deepeval
 #pip install cupy-cuda12x
 #git clone https://github.com/YangletLiu/FinLoRA
